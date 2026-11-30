@@ -10,6 +10,8 @@
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  *
+ * Copyright (c) 2025-2026 StatsDrone Inc.
+ *
  * NOTE: This is the v2 rewrite. The legacy single-file plugin (pldv-main.php)
  * is superseded and must NOT be active at the same time as this file.
  */
