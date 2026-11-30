@@ -67,4 +67,4 @@ Single-responsibility classes under the `PrettyLinksDV\` namespace in `includes/
 
 GPLv2 or later — see [LICENSE](LICENSE). GPL only requires sharing changes if
 you **distribute** the plugin to third parties; internal use and private
-modifications carry no such obligation. © 2025–2026 [StatsDrone](https://www.statsdrone.com)
+modifications carry no such obligation. Copyright © 2025–2026 [StatsDrone Inc.](https://www.statsdrone.com)
